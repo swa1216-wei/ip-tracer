@@ -1085,25 +1085,21 @@
       "target": "223.137.192.8",
       "elem": "G-2L3-3",
       "desc": "抵達 B-2L3-4"
-    },
-    {
-      "time": "2026-12-19 20:40:27",
-      "badge": "🔴 台灣告警",
-      "type": "ALERT",
-      "target": "42.71.32.8",
-      "elem": "G-CH-11U",
-      "desc": "🚨 台灣丟包 (未達節點)"
-    },
-    {
-      "time": "2026-12-19 20:40:27",
-      "badge": "🔴 台灣告警",
-      "type": "ALERT",
-      "target": "223.137.192.8",
-      "elem": "G-2L3-3",
-      "desc": "🚨 台灣丟包 (未達節點)"
     }
   ],
   "history_snapshots": [
+    {
+      "time": "2026-12-26 21:48:55",
+      "nodes": "台灣 ＋ 香港",
+      "total": 102,
+      "ok": 102,
+      "tw_nobr": 0,
+      "tw_priv": 0,
+      "ov_nobr": 0,
+      "ov_priv": 0,
+      "ov_city": "香港",
+      "failures": []
+    },
     {
       "time": "2026-12-26 14:44:31",
       "nodes": "台灣 ＋ 東京",
@@ -1527,32 +1523,9 @@
       "ov_priv": 0,
       "ov_city": "東京",
       "failures": []
-    },
-    {
-      "time": "2026-12-19 20:40:27",
-      "nodes": "台灣 ＋ 新加坡",
-      "total": 102,
-      "ok": 100,
-      "tw_nobr": 2,
-      "tw_priv": 0,
-      "ov_nobr": 0,
-      "ov_priv": 0,
-      "ov_city": "新加坡",
-      "failures": [
-        {
-          "target": "223.137.192.8",
-          "elem": "G-2L3-3",
-          "reason": "台灣丟包 (第 5 跳斷在 220.128.4.85)"
-        },
-        {
-          "target": "42.71.32.8",
-          "elem": "G-CH-11U",
-          "reason": "台灣丟包 (第 8 跳斷在 220.128.20.61)"
-        }
-      ]
     }
   ],
-  "overseas_idx": 1,
+  "overseas_idx": 2,
   "last_status": {
     "42.77.128.8": "OK",
     "42.77.192.8": "OK",

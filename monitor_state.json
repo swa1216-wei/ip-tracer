@@ -1061,17 +1061,21 @@
       "target": "223.141.192.8",
       "elem": "G-4L1-3",
       "desc": "🚨 台灣丟包 (未達節點)"
-    },
-    {
-      "time": "2026-12-20 04:26:51",
-      "badge": "🔴 香港告警",
-      "type": "ALERT",
-      "target": "42.70.64.8",
-      "elem": "G-2L1-11U",
-      "desc": "🚨 香港丟包 (未達節點)"
     }
   ],
   "history_snapshots": [
+    {
+      "time": "2026-12-27 06:28:56",
+      "nodes": "台灣 ＋ 東京",
+      "total": 102,
+      "ok": 102,
+      "tw_nobr": 0,
+      "tw_priv": 0,
+      "ov_nobr": 0,
+      "ov_priv": 0,
+      "ov_city": "東京",
+      "failures": []
+    },
     {
       "time": "2026-12-27 02:43:10",
       "nodes": "台灣 ＋ 新加坡",
@@ -1489,27 +1493,9 @@
       "ov_priv": 0,
       "ov_city": "新加坡",
       "failures": []
-    },
-    {
-      "time": "2026-12-20 04:26:51",
-      "nodes": "台灣 ＋ 香港",
-      "total": 102,
-      "ok": 101,
-      "tw_nobr": 0,
-      "tw_priv": 0,
-      "ov_nobr": 1,
-      "ov_priv": 0,
-      "ov_city": "香港",
-      "failures": [
-        {
-          "target": "42.70.64.8",
-          "elem": "G-2L1-11U",
-          "reason": "香港丟包 (第 0 跳斷在 無回應)"
-        }
-      ]
     }
   ],
-  "overseas_idx": 0,
+  "overseas_idx": 1,
   "last_status": {
     "42.77.128.8": "OK",
     "42.77.192.8": "OK",

@@ -1045,33 +1045,21 @@
       "target": "111.71.214.8",
       "elem": "G-4L1-1",
       "desc": "🚨 香港丟包 (未達節點)"
-    },
-    {
-      "time": "2026-12-20 16:24:52",
-      "badge": "🟢 香港恢復",
-      "type": "OK",
-      "target": "42.70.64.8",
-      "elem": "G-2L1-11U",
-      "desc": "抵達 B-2L1-2D"
-    },
-    {
-      "time": "2026-12-20 16:24:52",
-      "badge": "🟢 台灣恢復",
-      "type": "OK",
-      "target": "223.141.192.8",
-      "elem": "G-4L1-3",
-      "desc": "抵達 B-4L1-3"
-    },
-    {
-      "time": "2026-12-20 10:14:18",
-      "badge": "🔴 台灣告警",
-      "type": "ALERT",
-      "target": "223.141.192.8",
-      "elem": "G-4L1-3",
-      "desc": "🚨 台灣丟包 (未達節點)"
     }
   ],
   "history_snapshots": [
+    {
+      "time": "2026-12-27 16:33:51",
+      "nodes": "台灣 ＋ 新加坡",
+      "total": 102,
+      "ok": 102,
+      "tw_nobr": 0,
+      "tw_priv": 0,
+      "ov_nobr": 0,
+      "ov_priv": 0,
+      "ov_city": "新加坡",
+      "failures": []
+    },
     {
       "time": "2026-12-27 09:51:34",
       "nodes": "台灣 ＋ 香港",
@@ -1477,39 +1465,9 @@
       "ov_priv": 0,
       "ov_city": "新加坡",
       "failures": []
-    },
-    {
-      "time": "2026-12-20 16:24:52",
-      "nodes": "台灣 ＋ 香港",
-      "total": 102,
-      "ok": 102,
-      "tw_nobr": 0,
-      "tw_priv": 0,
-      "ov_nobr": 0,
-      "ov_priv": 0,
-      "ov_city": "香港",
-      "failures": []
-    },
-    {
-      "time": "2026-12-20 10:14:18",
-      "nodes": "台灣 ＋ 東京",
-      "total": 102,
-      "ok": 101,
-      "tw_nobr": 1,
-      "tw_priv": 0,
-      "ov_nobr": 0,
-      "ov_priv": 0,
-      "ov_city": "東京",
-      "failures": [
-        {
-          "target": "223.141.192.8",
-          "elem": "G-4L1-3",
-          "reason": "台灣丟包 (第 6 跳斷在 220.128.16.17)"
-        }
-      ]
     }
   ],
-  "overseas_idx": 2,
+  "overseas_idx": 0,
   "last_status": {
     "42.77.128.8": "OK",
     "42.77.192.8": "OK",
